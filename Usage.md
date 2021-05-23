@@ -28,4 +28,4 @@ After the Teleporter has finished charging up, you will be transported to your D
 ![](https://i.ibb.co/jDcWT9P/2021-05-23-22-53-07.png)
 
 Congratulations, you have just experienced the power of EnderRifts!
-However, your Teleporters are not able to just grant you this Power free of charge, learn more about that, here.
+However, your Teleporters are not able to just grant you this Power free of charge, learn more about that, [here.](https://github.com/FinalbossTom/EnderRifts/wiki/Refueling-and-Upgrading)
