@@ -28,3 +28,11 @@ In this Example, i chose "Home" however this may not really be the best idea on 
 
 ![](https://i.ibb.co/zmQgwWw/Screenshot-2021-05-23-233350.png)
 
+If you are done with this step, all you now need to do, is to drop the End Crystal onto the center Stone Brick and your Teleporter should be ready!
+
+![](https://i.ibb.co/8rkG1Y6/2021-05-23-22-50-36.png)
+
+(If this for some reason does not work, be sure to check the Structure again. And if that doesn't help, then maybe yelling at me will...)
+
+Now that you've got a brand new Teleporter standing around!
+However it would probably be best for you to find out on how to use it, here.
