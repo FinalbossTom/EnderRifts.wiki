@@ -35,4 +35,4 @@ If you are done with this step, all you now need to do, is to drop the End Cryst
 (If this for some reason does not work, be sure to check the Structure again. And if that doesn't help, then maybe yelling at me will...)
 
 Now that you've got a brand new Teleporter standing around!
-However it would probably be best for you to find out on how to use it, here.
+However it would probably be best for you to find out on how to use it, [here.](https://github.com/FinalbossTom/EnderRifts/wiki/Usage)
