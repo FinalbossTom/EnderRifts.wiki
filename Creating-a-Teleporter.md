@@ -24,7 +24,7 @@ The Name of the End Crystal is going to correspond to the Name of the Teleporter
 This should be chosen wisely, as the only way to rename a Teleporter is to break it and create a new one with a new End Crystal.
 The Name of the Teleporter is also important for Teleporting to it.
 
-In this Example, i chose "Home" however this may not really be the best idea on a Server with alot of other Players. (See here for why)
+In this Example, i chose "Home" however this may not really be the best idea on a Server with alot of other Players. (See [Usage](https://github.com/FinalbossTom/EnderRifts/wiki/Usage) for why)
 
 ![](https://i.ibb.co/zmQgwWw/Screenshot-2021-05-23-233350.png)
 
