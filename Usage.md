@@ -16,7 +16,7 @@ and after dropping it into your teleporter, it should now target the Teleporter 
 
 ![](https://i.ibb.co/sKcDXTf/2021-05-23-22-52-41.png)
 
-(Note: If there are multiple Teleporters with the same name, your Teleporter will always target the nearest)
+(Note: If there are multiple Teleporters with the same name, your Teleporter will always target the nearest of them)
 Once you have chosen that you want to go to your Destination, simply Ring the Bell in the centre of the Structure and a Ring should appear:
 
 ![](https://i.ibb.co/SxtvqLs/2021-05-23-22-52-52.png)
