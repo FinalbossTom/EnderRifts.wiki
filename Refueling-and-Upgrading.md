@@ -30,3 +30,4 @@ The alternative to fuel, is upgrading your Teleporter with a Powered Fuel Cell
 After dropping this Item into a Teleporter it will receive the listed upgrades.
 One of them is described as "No Structure needed", which means that you will no longer need any of the Stone Bricks from the Structure.
 The Only Thing that are still not able to remove is the Bell, but anything else is fair game.
+(Be careful however, as you cannot remove the block below the bell, as that would destroy it. Instead, place a block onto the bell, and it will replace the block below it.)
