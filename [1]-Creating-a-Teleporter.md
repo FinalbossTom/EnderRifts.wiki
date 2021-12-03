@@ -1,3 +1,5 @@
+# **Image links are currently broken, they will be fixed once i finished porting the Datapack to 1.18**
+
 In Order for you to be able to create a Teleporter, you need to meet these requirements:
 
 - Crafted an [End Crystal](https://minecraft.fandom.com/wiki/End_Crystal)
